@@ -1,4 +1,3 @@
 https://example.com
-https://example.com/olmayan-sayfa
 https://github.com
 
