@@ -15,3 +15,4 @@
 | --- | --- |
 | `scripts/healthcheck.sh <url>` | Checks if a URL returns HTTP 200, exits 1 otherwise |
 | `scripts/check-all.sh` | Runs the healthcheck for every URL in `scripts/urls.txt` |
+Run: ./scripts/check-all.sh
