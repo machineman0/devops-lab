@@ -15,7 +15,7 @@ public class HelloController {
     @GetMapping("/hello")
     public Map<String, String> hello() throws UnknownHostException {
         return Map.of(
-                "message", "Merhaba devops-lab",
+                "message", "Hello from devops-lab",
                 "host", InetAddress.getLocalHost().getHostName()
         );
     }
